@@ -32,7 +32,7 @@ class SafetyAbort(RuntimeError):
     pass
 
 
-def safe_measure(ad3, args, ch2_off, repeats=1):
+def safe_measure(ad3, args, ch2_off, repeats=1, check_rail=True):
     ms = [bench.measure(ad3, ch2_off, args.current_sign) for _ in range(repeats)]
     m = {k: float(np.mean([x[k] for x in ms])) for k in ms[0]}
     if abs(m["I"]) > 1.1 * args.max_current:
@@ -42,19 +42,19 @@ def safe_measure(ad3, args, ch2_off, repeats=1):
             f"Current reads negative ({m['I']*1e3:.1f} mA) while loading. "
             "Rerun with --current-sign -1 (or check CH2 polarity)."
         )
-    if abs(m["V_rail"]) < MIN_RAIL_V:
+    if check_rail and abs(m["V_rail"]) < MIN_RAIL_V:
         raise SafetyAbort(f"Rail collapsed: {m['V_rail']:.3f} V at {m['I']*1e3:.1f} mA")
     return m
 
 
-def seek(ad3, args, ch2_off, target):
+def seek(ad3, args, ch2_off, target, check_rail=True):
     """Raise/lower the gate until I is within tolerance of target.
 
     Returns None on success, otherwise a string describing why it failed.
     """
     tol = max(0.001, 0.02 * target)
     for _ in range(600):
-        m = safe_measure(ad3, args, ch2_off)
+        m = safe_measure(ad3, args, ch2_off, check_rail=check_rail)
         err = target - m["I"]
         if abs(err) <= tol:
             return None
@@ -76,6 +76,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--source", required=True, help='DUT input, e.g. "USB-C charger" or "J2 5.0V"')
     ap.add_argument("--rev", default="2.2")
+    ap.add_argument("--unit", default="", help='board ID, e.g. "U2" (goes into the file name, CSV header and legend)')
     ap.add_argument("--max-current", type=float, default=0.300, help="A (default 0.300)")
     ap.add_argument("--step", type=float, default=0.010, help="A (default 0.010)")
     ap.add_argument("--dwell", type=float, default=0.3, help="settle time per point, s")
@@ -96,6 +97,8 @@ def main():
 
     stamp = dt.datetime.now()
     label = re.sub(r"[^A-Za-z0-9]+", "-", args.source).strip("-") or "dut"
+    if args.unit:
+        label = re.sub(r"[^A-Za-z0-9]+", "-", args.unit).strip("-") + "_" + label
     out_dir = HERE / "data"
     out_dir.mkdir(exist_ok=True)
     csv_path = out_dir / f"{stamp:%Y%m%d-%H%M%S}_{label}_iv.csv"
@@ -158,6 +161,8 @@ def main():
     with open(csv_path, "w", newline="") as f:
         f.write(f"# NVC2 Rev {args.rev} -5V rail IV sweep\n")
         f.write(f"# date: {stamp:%Y-%m-%d %H:%M:%S}\n")
+        if args.unit:
+            f.write(f"# unit: {args.unit}\n")
         f.write(f"# source: {args.source}\n")
         f.write(f"# no-load rail: {v0:+.4f} V, CH2 offset {ch2_off*1e3:+.2f} mV, "
                 f"TIA {bench.TIA_GAIN_OHM} ohm, W1 max {args.gate_max} V, fs {bench.FS/1e6:g} MHz x {bench.N}\n")

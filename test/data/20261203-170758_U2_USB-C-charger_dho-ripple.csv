@@ -1,0 +1,12 @@
+# NVC2 Rev 2.2 -5V rail ripple, Rigol DHO
+# unit: U2
+# date: 2026-12-03 17:07:58
+# source: USB-C charger
+# scope: {'PROBe': '10', 'COUPling': 'AC', 'BWLimit': '20M', 'SCALe': '2.000000E-02', 'OFFSet': '0.000000E+00', 'TIMebase': '1.000000E-3', 'SRATe': '6.250000E+8', 'MDEPth': '1.0000E+07'}
+# 10x probe with ground spring at the DUT output (spring on -5 V, tip on DUT GND); AC coupling, 20 MHz hardware BW limit; 50 polls of Vpp/Vrms per load
+# result: complete
+target_mA,I_mA,V_rail_V,vpp_median_mV,vpp_p95_mV,vpp_max_mV,vrms_mean_mV,polls,scope_V_per_div
+0,0.01,-5.0222,75.84,77.16,79.23,11.40,50,0.02
+50,50.20,-5.0421,81.91,110.49,111.08,23.09,50,0.02
+100,100.50,-5.0515,25.20,26.47,27.02,5.94,50,0.005
+250,252.10,-4.8167,40.31,41.44,41.83,11.18,50,0.01

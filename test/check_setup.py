@@ -23,7 +23,7 @@ def main():
 
         ch2_off, v_rail, rip = bench.zero_current(ad3)
         print(f"Rail voltage (gate off): {v_rail:+.4f} V")
-        print(f"Rail ripple p-p (gate off, full BW): {rip*1e3:.1f} mV")
+        print(f"Rail ripple p-p (gate off, ~0.5 MHz BW): {rip*1e3:.1f} mV")
         print(f"CH2 zero-current offset: {ch2_off*1e3:+.2f} mV  (= {ch2_off/bench.TIA_GAIN_OHM*1e3:+.2f} mA)")
 
         h1, h2 = bench.hf_rms(ad3)

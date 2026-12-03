@@ -1,0 +1,2135 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "9e3be6d3-9180-4cdc-9aec-3719fa4393e2")
+	(paper "A4")
+	(title_block
+		(title "-5 V rail test setup (IV, ripple)")
+		(date "2026-12-03")
+		(rev "2.2")
+		(company "±5 V Breadboard Power Supply from USB-C")
+		(comment 1 "Electronic load: AD3 + IRF740; ripple: Rigol DHO814")
+	)
+	(lib_symbols
+		(symbol "Device:Q_NMOS"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "Q"
+				(at 5.08 1.27 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "Q_NMOS"
+				(at 5.08 -1.27 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "N-MOSFET transistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "NMOS N-MOS"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Q_NMOS_0_1"
+				(polyline
+					(pts
+						(xy 0.254 1.905) (xy 0.254 -1.905)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 0) (xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 2.286) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 0.508) (xy 0.762 -0.508)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.27) (xy 0.762 -2.286)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.778) (xy 3.302 -1.778) (xy 3.302 1.778) (xy 0.762 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 0) (xy 2.032 0.381) (xy 2.032 -0.381) (xy 1.016 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 1.651 0)
+					(radius 2.794)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54) (xy 2.54 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 2.54 -1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.921 0.381) (xy 3.683 0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.302 0.381) (xy 2.921 -0.254) (xy 3.683 -0.254) (xy 3.302 0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Q_NMOS_1_1"
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "setup:AD3"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim yes)
+			(in_bom no)
+			(on_board no)
+			(property "Reference" "B"
+				(at 0 22.86 0)
+				(effects
+					(font
+						(size 2 2)
+						(bold yes)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "Analog Discovery 3"
+				(at 0 22.352 0)
+				(effects
+					(font
+						(size 2.5 2.5)
+						(bold yes)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 2 2)
+						(bold yes)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 2 2)
+						(bold yes)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 2 2)
+						(bold yes)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "AD3_0_1"
+				(rectangle
+					(start -17.78 20.32)
+					(end 17.78 -20.32)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "AD3_1_1"
+				(pin passive line
+					(at -20.32 15.24 0)
+					(length 2.54)
+					(name "W1"
+						(effects
+							(font
+								(size 2 2)
+								(bold yes)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 2 2)
+								(bold yes)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -20.32 10.16 0)
+					(length 2.54)
+					(name "V+"
+						(effects
+							(font
+								(size 2 2)
+								(bold yes)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 2 2)
+								(bold yes)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -20.32 5.08 0)
+					(length 2.54)
+					(name "CH1+"
+						(effects
+							(font
+								(size 2 2)
+								(bold yes)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 2 2)
+								(bold yes)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -20.32 0 0)
+					(length 2.54)
+					(name "CH1−"
+						(effects
+							(font
+								(size 2 2)
+								(bold yes)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 2 2)
+								(bold yes)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -20.32 -5.08 0)
+					(length 2.54)
+					(name "CH2+"
+						(effects
+							(font
+								(size 2 2)
+								(bold yes)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 2 2)
+								(bold yes)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -20.32 -10.16 0)
+					(length 2.54)
+					(name "CH2−"
+						(effects
+							(font
+								(size 2 2)
+								(bold yes)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 2 2)
+								(bold yes)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -20.32 -15.24 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 2 2)
+								(bold yes)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 2 2)
+								(bold yes)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "setup:CHARGER"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim yes)
+			(in_bom no)
+			(on_board no)
+			(property "Reference" "B"
+				(at 0 7.62 0)
+				(effects
+					(font
+						(size 2 2)
+						(bold yes)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "USB-C charger (isolated)"
+				(at 0 7.112 0)
+				(effects
+					(font
+						(size 2.5 2.5)
+						(bold yes)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 2 2)
+						(bold yes)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 2 2)
+						(bold yes)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 2 2)
+						(bold yes)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "CHARGER_0_1"
+				(rectangle
+					(start -12.7 5.08)
+					(end 12.7 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "CHARGER_1_1"
+				(pin passive line
+					(at 15.24 0 180)
+					(length 2.54)
+					(name "USB-C"
+						(effects
+							(font
+								(size 2 2)
+								(bold yes)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 2 2)
+								(bold yes)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "setup:CURRENT_AMP"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim yes)
+			(in_bom no)
+			(on_board no)
+			(property "Reference" "B"
+				(at 0 12.7 0)
+				(effects
+					(font
+						(size 2 2)
+						(bold yes)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "Current-sense amp, 4 Ω"
+				(at 0 12.192 0)
+				(effects
+					(font
+						(size 2.5 2.5)
+						(bold yes)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 2 2)
+						(bold yes)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 2 2)
+						(bold yes)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 2 2)
+						(bold yes)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "CURRENT_AMP_0_1"
+				(rectangle
+					(start -15.24 10.16)
+					(end 15.24 -10.16)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "CURRENT_AMP_1_1"
+				(pin passive line
+					(at -17.78 5.08 0)
+					(length 2.54)
+					(name "I_{in}"
+						(effects
+							(font
+								(size 2 2)
+								(bold yes)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 2 2)
+								(bold yes)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -12.7 90)
+					(length 2.54)
+					(name "I_{out}"
+						(effects
+							(font
+								(size 2 2)
+								(bold yes)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 2 2)
+								(bold yes)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 7.62 180)
+					(length 2.54)
+					(name "OUT+"
+						(effects
+							(font
+								(size 2 2)
+								(bold yes)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 2 2)
+								(bold yes)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 2.54 180)
+					(length 2.54)
+					(name "OUT−"
+						(effects
+							(font
+								(size 2 2)
+								(bold yes)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 2 2)
+								(bold yes)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 -2.54 180)
+					(length 2.54)
+					(name "V+"
+						(effects
+							(font
+								(size 2 2)
+								(bold yes)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 2 2)
+								(bold yes)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 -7.62 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 2 2)
+								(bold yes)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 2 2)
+								(bold yes)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "setup:DHO"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim yes)
+			(in_bom no)
+			(on_board no)
+			(property "Reference" "B"
+				(at 0 10.16 0)
+				(effects
+					(font
+						(size 2 2)
+						(bold yes)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "Rigol DHO814, CH1"
+				(at 0 9.652 0)
+				(effects
+					(font
+						(size 2.5 2.5)
+						(bold yes)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 2 2)
+						(bold yes)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 2 2)
+						(bold yes)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 2 2)
+						(bold yes)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "DHO_0_1"
+				(rectangle
+					(start -17.78 7.62)
+					(end 17.78 -7.62)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "DHO_1_1"
+				(pin passive line
+					(at -20.32 2.54 0)
+					(length 2.54)
+					(name "TIP"
+						(effects
+							(font
+								(size 2 2)
+								(bold yes)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 2 2)
+								(bold yes)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -20.32 -2.54 0)
+					(length 2.54)
+					(name "SPRING"
+						(effects
+							(font
+								(size 2 2)
+								(bold yes)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 2 2)
+								(bold yes)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "setup:DUT"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim yes)
+			(in_bom no)
+			(on_board no)
+			(property "Reference" "B"
+				(at 0 12.7 0)
+				(effects
+					(font
+						(size 2 2)
+						(bold yes)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "DUT: ±5 V supply, Rev 2.2"
+				(at 0 12.192 0)
+				(effects
+					(font
+						(size 2.5 2.5)
+						(bold yes)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 2 2)
+						(bold yes)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 2 2)
+						(bold yes)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 2 2)
+						(bold yes)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "DUT_0_1"
+				(rectangle
+					(start -15.24 10.16)
+					(end 15.24 -10.16)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "DUT_1_1"
+				(pin passive line
+					(at -17.78 0 0)
+					(length 2.54)
+					(name "J1"
+						(effects
+							(font
+								(size 2 2)
+								(bold yes)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 2 2)
+								(bold yes)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -12.7 90)
+					(length 2.54)
+					(name "−5V"
+						(effects
+							(font
+								(size 2 2)
+								(bold yes)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 2 2)
+								(bold yes)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 5.08 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 2 2)
+								(bold yes)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 2 2)
+								(bold yes)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "Notes\n1. Power the DUT from an ISOLATED USB-C charger. AD3 GND, the DHO's earth ground and the laptop\n    all sit on the DUT −5 V rail: a shared ground would short −5 V to GND.\n2. CH1± and the DHO probe connect at the DUT output on the breadboard. DHO: 10× probe, tip on DUT GND,\n    ground spring on −5 V only, AC coupled, 20 MHz BW limit.\n3. Load current I = V(CH2) / 4 Ω. The load current flows from DUT GND into the amp (I_{in}) and out to the IRF740 drain (I_{out}).\n4. R1 (330 Ω) sits at the IRF740 gate pin: without it the load oscillated at ~5 MHz. The scripts limit W1 to ≤ 5 V.\n5. Scripts: test/iv_sweep.py, updown_hold.py, ripple.py (AD3 only); dho_ripple.py (AD3 load + DHO ripple)."
+		(exclude_from_sim no)
+		(at 38.1 129.54 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "2eb2b2af-c53e-4985-953e-af893d8ad375")
+	)
+	(wire
+		(pts
+			(xy 220.98 73.66) (xy 215.9 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3aef11b1-5889-4abd-bb32-8c7db432a478")
+	)
+	(wire
+		(pts
+			(xy 172.72 55.88) (xy 180.34 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "425a7df6-529f-4b1e-a277-e4e8da1da10c")
+	)
+	(wire
+		(pts
+			(xy 147.32 71.12) (xy 147.32 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "45dccf0e-c84f-4702-9f1b-c27f63ddcdf8")
+	)
+	(wire
+		(pts
+			(xy 101.6 71.12) (xy 101.6 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "47c2f8da-334b-4430-87ed-016b3ed40b69")
+	)
+	(wire
+		(pts
+			(xy 172.72 60.96) (xy 180.34 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4b6286ec-f85a-42c8-9519-324cc847d221")
+	)
+	(wire
+		(pts
+			(xy 172.72 50.8) (xy 180.34 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "588a7c92-853a-4c65-b846-9b818ec3e238")
+	)
+	(wire
+		(pts
+			(xy 220.98 63.5) (xy 215.9 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "58ed4a8d-a0ce-4dc6-93b0-aec0898e2640")
+	)
+	(wire
+		(pts
+			(xy 114.3 88.9) (xy 123.19 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ac1ba80-942a-4b00-a4b9-b1ae843a1a2d")
+	)
+	(wire
+		(pts
+			(xy 63.5 58.42) (xy 76.2 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "68402d87-f315-4883-86c5-0285a5192588")
+	)
+	(wire
+		(pts
+			(xy 220.98 48.26) (xy 215.9 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "69961829-96bf-4775-abe9-00583ae06ded")
+	)
+	(wire
+		(pts
+			(xy 111.76 53.34) (xy 137.16 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6df8a254-f6c2-4966-9c85-06b6ccad2e42")
+	)
+	(wire
+		(pts
+			(xy 101.6 109.22) (xy 147.32 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8051abc1-fcdb-4e1c-9b0f-012186c943f0")
+	)
+	(wire
+		(pts
+			(xy 147.32 109.22) (xy 147.32 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8979867a-3390-479f-a78e-a2047e803895")
+	)
+	(wire
+		(pts
+			(xy 220.98 53.34) (xy 215.9 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b02f34e-68fc-469c-9838-9bbe86e02449")
+	)
+	(wire
+		(pts
+			(xy 130.81 88.9) (xy 139.7 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "918b95ff-67fb-44db-922d-b9198a8bf591")
+	)
+	(wire
+		(pts
+			(xy 172.72 66.04) (xy 180.34 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b901262b-6a18-4877-b3b2-7f6e8761aab4")
+	)
+	(wire
+		(pts
+			(xy 220.98 109.22) (xy 215.9 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b9f9f582-e135-497c-acf3-eb983891c460")
+	)
+	(wire
+		(pts
+			(xy 220.98 68.58) (xy 215.9 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c18befa8-2baf-45b3-881c-8a8e36c4ffe3")
+	)
+	(wire
+		(pts
+			(xy 220.98 58.42) (xy 215.9 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d94f8acf-5db7-4db0-aaa3-63a13408f99e")
+	)
+	(wire
+		(pts
+			(xy 220.98 104.14) (xy 215.9 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dedd9a89-184f-4375-af3c-ce5a521154fb")
+	)
+	(wire
+		(pts
+			(xy 220.98 78.74) (xy 215.9 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f62317a2-33e1-4313-b4e7-1141264eda68")
+	)
+	(label "GND_DUT"
+		(at 121.92 53.34 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "1ecf7aad-10fc-4325-856e-2fe13afcfa57")
+	)
+	(label "AMP_V+"
+		(at 180.34 60.96 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "25c2128b-b80a-4f26-80f3-eac06601a7eb")
+	)
+	(label "−5V_DUT"
+		(at 215.9 78.74 180)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+			)
+			(justify right bottom)
+		)
+		(uuid "2ed7875f-aff1-4da6-af94-0e69546f9aa9")
+	)
+	(label "AMP_OUT+"
+		(at 215.9 68.58 180)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+			)
+			(justify right bottom)
+		)
+		(uuid "50a788f4-0594-4135-a752-f7c1cfca13a3")
+	)
+	(label "GND_DUT"
+		(at 215.9 104.14 180)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+			)
+			(justify right bottom)
+		)
+		(uuid "5faf9cf1-f8d1-404a-b149-42c0d6430f79")
+	)
+	(label "W1"
+		(at 215.9 48.26 180)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+			)
+			(justify right bottom)
+		)
+		(uuid "6c0bd2eb-82a2-465b-a50a-95170007cd19")
+	)
+	(label "−5V_DUT"
+		(at 215.9 109.22 180)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+			)
+			(justify right bottom)
+		)
+		(uuid "72324652-5038-4b6b-ba73-ae42ed211256")
+	)
+	(label "AMP_OUT+"
+		(at 180.34 50.8 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "76759914-76c8-4090-9223-82f9ebdff192")
+	)
+	(label "AMP_OUT−"
+		(at 180.34 55.88 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "8142da2b-fb28-4f65-b9c8-dbbb6ba9aa5d")
+	)
+	(label "−5V_DUT"
+		(at 215.9 58.42 180)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+			)
+			(justify right bottom)
+		)
+		(uuid "8f904189-ceec-482c-bbdc-4636b3494fa8")
+	)
+	(label "W1"
+		(at 114.3 88.9 180)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+			)
+			(justify right bottom)
+		)
+		(uuid "9d1ad75c-fb83-41e4-9648-8e5f57ba191b")
+	)
+	(label "−5V_DUT"
+		(at 180.34 66.04 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "c1509f2b-4273-478c-a672-1c314d1722bf")
+	)
+	(label "−5V_DUT"
+		(at 119.38 109.22 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "e4680079-ac5c-4a9a-8918-404896ebb5f9")
+	)
+	(label "AMP_V+"
+		(at 215.9 53.34 180)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+			)
+			(justify right bottom)
+		)
+		(uuid "ee157956-780d-472a-8964-b859f37f44dc")
+	)
+	(label "AMP_OUT−"
+		(at 215.9 73.66 180)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+			)
+			(justify right bottom)
+		)
+		(uuid "f6ffb78a-77cc-45db-b7a2-33654ea7ccbd")
+	)
+	(label "GND_DUT"
+		(at 215.9 63.5 180)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+			)
+			(justify right bottom)
+		)
+		(uuid "f7e8f759-4a3e-41c9-8438-62a70b61118e")
+	)
+	(symbol
+		(lib_id "setup:DUT")
+		(at 93.98 58.42 0)
+		(unit 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "5aea048c-42d2-4b9c-81d9-71f68ea0cd89")
+		(property "Reference" "B2"
+			(at 93.98 45.72 0)
+			(effects
+				(font
+					(size 2 2)
+					(bold yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "DUT: ±5 V supply, Rev 2.2"
+			(at 93.98 43.688 0)
+			(effects
+				(font
+					(size 2.5 2.5)
+					(bold yes)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 93.98 58.42 0)
+			(effects
+				(font
+					(size 2 2)
+					(bold yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 93.98 58.42 0)
+			(effects
+				(font
+					(size 2 2)
+					(bold yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 93.98 58.42 0)
+			(effects
+				(font
+					(size 2 2)
+					(bold yes)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "90574610-25c3-40be-88df-afb4937e0f5c")
+		)
+		(pin "2"
+			(uuid "34525e1a-cba7-4107-a285-1d09e7969ed5")
+		)
+		(pin "3"
+			(uuid "a0e7b914-249c-451b-b7eb-444f05c970a8")
+		)
+		(instances
+			(project "test_setup"
+				(path "/9e3be6d3-9180-4cdc-9aec-3719fa4393e2"
+					(reference "B2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "setup:DHO")
+		(at 241.3 106.68 0)
+		(unit 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "5b104f5d-d77a-4cd1-9cf8-ea95278794d1")
+		(property "Reference" "B5"
+			(at 241.3 96.52 0)
+			(effects
+				(font
+					(size 2 2)
+					(bold yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "Rigol DHO814, CH1"
+			(at 241.3 94.742 0)
+			(effects
+				(font
+					(size 2.5 2.5)
+					(bold yes)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 241.3 106.68 0)
+			(effects
+				(font
+					(size 2 2)
+					(bold yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 241.3 106.68 0)
+			(effects
+				(font
+					(size 2 2)
+					(bold yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 241.3 106.68 0)
+			(effects
+				(font
+					(size 2 2)
+					(bold yes)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "efe03500-d1d6-4089-9103-45abc505103a")
+		)
+		(pin "2"
+			(uuid "41928107-78f0-4484-9921-f3b79dcbc1bc")
+		)
+		(instances
+			(project "test_setup"
+				(path "/9e3be6d3-9180-4cdc-9aec-3719fa4393e2"
+					(reference "B5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:Q_NMOS")
+		(at 144.78 88.9 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "70c2c87d-9a19-427b-b8ed-26238cb7172d")
+		(property "Reference" "Q1"
+			(at 149.86 86.36 0)
+			(effects
+				(font
+					(size 2 2)
+					(bold yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "IRF740"
+			(at 149.86 91.44 0)
+			(effects
+				(font
+					(size 2 2)
+					(bold yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 144.78 88.9 0)
+			(effects
+				(font
+					(size 2 2)
+					(bold yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 144.78 88.9 0)
+			(effects
+				(font
+					(size 2 2)
+					(bold yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 144.78 88.9 0)
+			(effects
+				(font
+					(size 2 2)
+					(bold yes)
+				)
+				(hide yes)
+			)
+		)
+		(pin "G"
+			(uuid "fe6527e5-2a2c-4d97-be60-ed4c58f32487")
+		)
+		(pin "D"
+			(uuid "ee1d2018-c545-455a-95c8-66f09762a18b")
+		)
+		(pin "S"
+			(uuid "b79d74ce-9f7e-4585-8c68-586f5bfdd3cc")
+		)
+		(instances
+			(project "test_setup"
+				(path "/9e3be6d3-9180-4cdc-9aec-3719fa4393e2"
+					(reference "Q1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 127 88.9 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "9299529e-9118-49b8-923a-cc84faee6018")
+		(property "Reference" "R1"
+			(at 127 85.09 90)
+			(effects
+				(font
+					(size 2 2)
+					(bold yes)
+				)
+			)
+		)
+		(property "Value" "330 Ω"
+			(at 127 92.71 90)
+			(effects
+				(font
+					(size 2 2)
+					(bold yes)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 127 88.9 0)
+			(effects
+				(font
+					(size 2 2)
+					(bold yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 127 88.9 0)
+			(effects
+				(font
+					(size 2 2)
+					(bold yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 127 88.9 0)
+			(effects
+				(font
+					(size 2 2)
+					(bold yes)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f93ffc97-18f0-4037-bcdc-8dd13e0b8c2b")
+		)
+		(pin "2"
+			(uuid "b542feb4-33b5-49ba-8ca3-8577b71c1b43")
+		)
+		(instances
+			(project "test_setup"
+				(path "/9e3be6d3-9180-4cdc-9aec-3719fa4393e2"
+					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "setup:CHARGER")
+		(at 48.26 58.42 0)
+		(unit 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "cffa2d5d-431c-4f41-8ee1-09e464b60f12")
+		(property "Reference" "B1"
+			(at 48.26 50.8 0)
+			(effects
+				(font
+					(size 2 2)
+					(bold yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "USB-C charger (isolated)"
+			(at 48.26 49.276 0)
+			(effects
+				(font
+					(size 2.5 2.5)
+					(bold yes)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 48.26 58.42 0)
+			(effects
+				(font
+					(size 2 2)
+					(bold yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 48.26 58.42 0)
+			(effects
+				(font
+					(size 2 2)
+					(bold yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 48.26 58.42 0)
+			(effects
+				(font
+					(size 2 2)
+					(bold yes)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "a37ae0d7-af9f-4e33-9a95-59bc35766e92")
+		)
+		(instances
+			(project "test_setup"
+				(path "/9e3be6d3-9180-4cdc-9aec-3719fa4393e2"
+					(reference "B1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "setup:AD3")
+		(at 241.3 63.5 0)
+		(unit 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "dfc45815-c809-46b4-936a-f583861a7592")
+		(property "Reference" "B4"
+			(at 241.3 40.64 0)
+			(effects
+				(font
+					(size 2 2)
+					(bold yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "Analog Discovery 3"
+			(at 241.3 39.116 0)
+			(effects
+				(font
+					(size 2.5 2.5)
+					(bold yes)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 241.3 63.5 0)
+			(effects
+				(font
+					(size 2 2)
+					(bold yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 241.3 63.5 0)
+			(effects
+				(font
+					(size 2 2)
+					(bold yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 241.3 63.5 0)
+			(effects
+				(font
+					(size 2 2)
+					(bold yes)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "509dada3-28c3-4e43-b48a-2664fd8357d5")
+		)
+		(pin "2"
+			(uuid "5170a0db-3a3d-41c9-8114-97074f6ebedc")
+		)
+		(pin "3"
+			(uuid "ddd40b40-5ba2-4f3d-b513-819717f32068")
+		)
+		(pin "4"
+			(uuid "86af90a5-a52b-4634-9004-de7bdb7437d3")
+		)
+		(pin "5"
+			(uuid "29a82149-b1d3-4b39-8eaa-11076995b730")
+		)
+		(pin "6"
+			(uuid "332cbfa1-0c44-4539-a157-545822634a1d")
+		)
+		(pin "7"
+			(uuid "d55072b5-0f2a-4981-8cef-2fd20954ff53")
+		)
+		(instances
+			(project "test_setup"
+				(path "/9e3be6d3-9180-4cdc-9aec-3719fa4393e2"
+					(reference "B4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "setup:CURRENT_AMP")
+		(at 154.94 58.42 0)
+		(unit 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "f0e74d0a-4664-44b2-b71d-60d969f9b351")
+		(property "Reference" "B3"
+			(at 154.94 45.72 0)
+			(effects
+				(font
+					(size 2 2)
+					(bold yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "Current-sense amp, 4 Ω"
+			(at 154.94 44.45 0)
+			(effects
+				(font
+					(size 2.5 2.5)
+					(bold yes)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 154.94 58.42 0)
+			(effects
+				(font
+					(size 2 2)
+					(bold yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 154.94 58.42 0)
+			(effects
+				(font
+					(size 2 2)
+					(bold yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 154.94 58.42 0)
+			(effects
+				(font
+					(size 2 2)
+					(bold yes)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "0a1fdc11-ffc5-43a4-b835-b17702a8bdda")
+		)
+		(pin "2"
+			(uuid "43a110f0-9d5e-43c8-aa91-a8b47915c581")
+		)
+		(pin "3"
+			(uuid "de8bef99-eb33-4a7f-87dd-9044940b4ea8")
+		)
+		(pin "4"
+			(uuid "94e91c07-a81c-443d-923f-fb4e8c795086")
+		)
+		(pin "5"
+			(uuid "5c1dafd5-61f3-443d-828c-1a0d13cc7922")
+		)
+		(pin "6"
+			(uuid "15d897b5-b769-4d89-974d-6f4401fe8e4a")
+		)
+		(instances
+			(project "test_setup"
+				(path "/9e3be6d3-9180-4cdc-9aec-3719fa4393e2"
+					(reference "B3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

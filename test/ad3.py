@@ -114,8 +114,19 @@ class AD3:
         d.FDwfAnalogInFrequencySet(h, c_double(fs))
         d.FDwfAnalogInBufferSizeSet(h, c_int(n))
         d.FDwfAnalogInConfigure(h, c_int(1), c_int(0))
+        # The device caps the size at its buffer limit; the readback is only valid after Configure.
+        actual = c_int()
+        d.FDwfAnalogInBufferSizeGet(h, byref(actual))
+        if actual.value > 0:
+            self.n = actual.value
         time.sleep(0.2)
         return self.scope_settings()
+
+    def buffer_max(self):
+        """Largest single-acquisition buffer (samples per channel)."""
+        lo, hi = c_int(), c_int()
+        self.dwf.FDwfAnalogInBufferSizeInfo(self.hdwf, byref(lo), byref(hi))
+        return hi.value
 
     def scope_settings(self):
         out = {}

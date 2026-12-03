@@ -1,0 +1,9 @@
+# NVC2 Rev 2.2 -5V rail ripple, Rigol DHO
+# unit: U3
+# date: 2026-12-03 16:57:50
+# source: USB-C charger
+# scope: {'PROBe': '10', 'COUPling': 'AC', 'BWLimit': '20M', 'SCALe': '2.000000E-02', 'OFFSet': '0.000000E+00', 'TIMebase': '1.000000E-3', 'SRATe': '6.250000E+8', 'MDEPth': '1.0000E+07'}
+# 10x probe with ground spring at the DUT output (spring on -5 V, tip on DUT GND); AC coupling, 20 MHz hardware BW limit; 50 polls of Vpp/Vrms per load
+# result: aborted: could not settle at 10 mA (current jumps/latches; last 8.9 mA, CH2 HF rms 1.2 mV) - electronic load unstable
+target_mA,I_mA,V_rail_V,vpp_median_mV,vpp_p95_mV,vpp_max_mV,vrms_mean_mV,polls,scope_V_per_div
+0,-0.00,-5.0011,77.08,78.32,79.46,11.38,50,0.02

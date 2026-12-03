@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "setup")(type "KiCad")(uri "${KIPRJMOD}/setup.kicad_sym")(options "")(descr "Test bench blocks"))
+)

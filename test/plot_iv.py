@@ -33,6 +33,8 @@ def plot_files(paths, out):
     for p in paths:
         meta, d = load(p)
         lbl = meta.get("source", Path(p).stem)
+        if meta.get("unit"):
+            lbl = f"{meta['unit']}, {lbl}"
         ax.plot(d["I_mA"], d["V_rail_V"], "o-", ms=4, lw=1, label=lbl)
         ax2.plot(d["I_mA"], d["ripple_pp_mV"], "o-", ms=3, lw=1, label=lbl)
         if "osc" in d.dtype.names and np.any(d["osc"] > 0):
@@ -44,7 +46,7 @@ def plot_files(paths, out):
     ax.set_ylabel("Rail voltage (V)")
     ax.grid(True, alpha=0.4)
     ax.legend()
-    ax2.set_ylabel("Ripple p-p (mV)\n(1 MHz, full BW)")
+    ax2.set_ylabel("Ripple p-p (mV)\n(1 MS/s averaged, ~0.5 MHz BW)")
     ax2.set_xlabel("Load current (mA)")
     ax2.set_xlim(0, xmax)
     ax2.set_ylim(bottom=0)

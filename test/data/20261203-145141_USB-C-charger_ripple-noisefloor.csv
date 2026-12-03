@@ -1,0 +1,10 @@
+# NVC2 Rev 2.2 -5V rail ripple NOISE FLOOR (CH1 probes shorted)
+# date: 2026-12-03 14:51:41
+# source: USB-C charger
+# LF: 1 MS/s, AD3 averaging filter (~0.5 MHz BW), single 16.4 ms record
+# HF: 100 MS/s, 20 MHz 2nd-order Butterworth (software), 50 captures; pp_total = max(all) - min(all)
+# CH1 differential at the DUT output on the breadboard
+# result: complete
+target_mA,I_mA,V_rail_V,lf_pp_mV,lf_rms_mV,hf_pp_total_mV,hf_pp_median_mV,hf_pp_p95_mV,hf_rms_mV,hf_captures,hf_capture_us,lf_record_ms
+0,0.01,0.0010,1.64,0.22,7.56,5.70,6.34,0.72,50,161.8,16.4
+250,253.90,0.0013,1.80,0.26,7.03,5.67,6.37,0.71,50,161.8,16.4

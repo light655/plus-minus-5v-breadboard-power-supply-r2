@@ -14,15 +14,20 @@ Current hardware: **Rev 2.2**. See [CHANGELOG.md](CHANGELOG.md) for revision his
 - Left breadboard rail selectable between +5 V and -5 V (J3); right rail fixed at +5 V
 - Indicator LEDs for power and the left-rail selection
 
-## Specifications (Rev 2.2, typical, USB-C input)
+## Specifications (Rev 2.2, USB-C input, 4 units measured)
 
 | Parameter | Condition | Value |
 |---|---|---|
-| -5 V output voltage | 0–100 mA | -5.00 V ±1 % |
-| | 250 mA | -4.77 V |
+| -5 V output voltage | 0–100 mA | -5.01 V typ (-5.00 to -5.06 V) |
+| | 250 mA | -4.79 V typ (-4.77 to -4.81 V) |
 | Maximum continuous current, -5 V rail | | 250 mA |
-| Output resistance above 110 mA | | ≈ 1.8 Ω |
+| Regulation limit (knee) | | 110 mA |
+| -5 V ripple, 20 MHz BW | below 60 mA (pulse-skipping) | ≤ 120 mVpp |
+| | 100 mA | 25 mVpp typ, ≤ 30 mVpp |
+| | 250 mA | 40 mVpp typ, ≤ 50 mVpp |
 | Short-circuit protection, -5 V rail | | None |
+
+Measured at room temperature at the breadboard rail, powered from a USB-C charger through J1. Typical values are the mean of four units; ranges are the measured spread, not guaranteed limits. Ripple measured with a 10× probe and ground spring, 20 MHz bandwidth limit. The +5 V rail and the J2 input are not yet characterised.
 
 ## Connectors
 

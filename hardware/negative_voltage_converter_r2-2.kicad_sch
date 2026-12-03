@@ -5,10 +5,10 @@
 	(uuid "a01c0b8d-f3b1-44ed-8497-aefe88b12c27")
 	(paper "A4")
 	(title_block
-		(title "Negative Voltage Converter")
-		(date "2025-12-01")
+		(title "±5 V Breadboard Power Supply")
+		(date "2026-12-03")
 		(rev "2.2")
-		(company "Elekchick Studio")
+		(company "Elechick Studio")
 	)
 	(lib_symbols
 		(symbol "Connector:Conn_01x02_Pin"

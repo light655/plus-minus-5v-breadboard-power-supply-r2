@@ -1,4 +1,5 @@
 # NVC2 Rev 2.2 -5V rail IV sweep
+# unit: U1
 # date: 2026-12-02 20:17:40
 # source: USB-C charger (isolated), via J1 + D1
 # no-load rail: -4.9984 V, CH2 offset -1.41 mV, TIA 4.0 ohm, W1 max 5.0 V, fs 1 MHz x 16384

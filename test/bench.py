@@ -68,6 +68,7 @@ def hf_rms(ad3, n=8192):
     """
     ad3.setup_scope(HF_FS, n, ch1_range=5.0, ch1_offset=-5.0, ch2_range=5.0)
     ch1, ch2 = ad3.acquire()
+    n = ch1.size
     f = np.fft.rfftfreq(n, 1 / HF_FS)
     out = []
     for c in (ch1, ch2):
