@@ -1,0 +1,17 @@
+# Private notes, raw photos, working files (not part of the public repo)
+private/
+
+# KiCad
+*-backups/
+production/backups/
+*.lck
+fp-info-cache
+*.kicad_prl
+_autosave-*
+
+# LibreOffice
+.~lock.*#
+
+# Digilent WaveForms SDK log / Python
+DebugErc.log
+__pycache__/
