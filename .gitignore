@@ -3,7 +3,7 @@ private/
 
 # KiCad
 *-backups/
-production/backups/
+**/production/backups/
 *.lck
 fp-info-cache
 *.kicad_prl

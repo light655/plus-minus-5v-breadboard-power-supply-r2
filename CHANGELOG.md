@@ -10,7 +10,7 @@ Minor revision of Rev 2.
 - **Removed the current-sense resistor** (R1, "R270"); MC34063 Ipk (pin 7) is tied to Vin. The -5 V rail has no short-circuit protection.
 - Designators changed: left-rail jumper J7 → **J3**, power LED D2 → **D5**.
 
-Measured (four units, USB-C input, room temperature): -5 V rail -5.00 to -5.06 V from 0 to 100 mA, regulation knee at about 110 mA, -4.77 to -4.81 V at 250 mA. Ripple (20 MHz BW): up to 120 mVpp below 60 mA, where the MC34063 skips pulses; ≤ 30 mVpp at 100 mA and ≤ 50 mVpp at 250 mA. See [test/data](test/data) and the [datasheet](docs/datasheet_r2-2.pdf).
+Measured (four units, USB-C input, room temperature): -5 V rail -5.00 to -5.06 V from 0 to 100 mA, regulation knee at about 110 mA, -4.77 to -4.81 V at 250 mA. Ripple (20 MHz BW): up to 120 mVpp below 60 mA, where the MC34063 skips pulses; ≤ 30 mVpp at 100 mA and ≤ 50 mVpp at 250 mA. See [test/data/rev2.2](test/data/rev2.2) and the [datasheet](docs/datasheet_r2-2.pdf).
 
 ## Rev 2
 

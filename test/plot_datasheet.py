@@ -24,7 +24,7 @@ import numpy as np  # noqa: E402
 from plot_iv import load  # noqa: E402
 
 HERE = Path(__file__).resolve().parent
-DATA = HERE / "data"
+DATA = HERE / "data" / "rev2.2"
 
 # Categorical slots 1-4 (validated palette: light surface). Each unit also gets its own
 # marker and a direct label, so identity never relies on colour alone.
@@ -32,7 +32,7 @@ COLORS = ["#257de0", "#f47230", "#00b894", "#f2a600"]
 MARKERS = ["o", "s", "^", "D"]
 INK, INK2, GRID = "#1f1f1f", "#5f5f5f", "#e3e3e3"
 
-IV_FILES = [DATA / "rev2.2" / "20261202-201740_usb-c_iv.csv"]  # U1; U2-U4 found by glob
+IV_FILES = [DATA / "20261202-201740_usb-c_iv.csv"]  # U1; U2-U4 found by glob
 RIPPLE_U1 = [DATA / "20261203-161239_USB-C-charger_dho-ripple.csv"]
 NOISE_FLOOR = DATA / "20261203-161801_USB-C-charger_dho-ripple-noisefloor.csv"
 RATED_MA = 250

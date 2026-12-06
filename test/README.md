@@ -35,7 +35,7 @@ The gate resistor is needed: without it the IRF740 and its wiring oscillated at 
 python3 check_setup.py                         # preflight: rail voltage, current offset, oscillation level
 python3 iv_sweep.py --source "USB-C charger" --gate-max 5.0
 python3 iv_sweep.py --source "USB-C charger" --gate-max 5.0 --unit U2   # label the board under test
-python3 plot_iv.py data/rev2.2/*.csv -o overlay.png
+python3 plot_iv.py data/rev2.2/*_iv.csv -o overlay.png
 python3 plot_datasheet.py                      # datasheet figures (I-V of all units, 20 MHz ripple) -> ../docs/images
 python3 ripple.py --source "USB-C charger" --gate-max 5.0                 # ripple at 0/50/100/250 mA
 python3 ripple.py --source "USB-C charger" --gate-max 5.0 --probe-shorted --loads 0,250   # both CH1 probes on DUT GND
@@ -43,7 +43,7 @@ python3 ripple.py --source "USB-C charger" --gate-max 5.0 --probe-shorted --load
 ~/miniconda3/envs/pyvisa/bin/python dho_ripple.py --source "USB-C charger" --gate-max 5.0 --noise-floor --loads 0,250   # probe tip on its own ground
 ```
 
-`iv_sweep.py` steps the load from 0 to 300 mA in 10 mA steps (`--max-current`, `--step`), adjusting the gate in a closed loop at each point. It stops and turns the gate off on over-current, a negative current reading (wrong CH2 polarity: use `--current-sign -1`), rail collapse (|V| < 3 V), load oscillation, or if the current can't be reached within the gate limit (default 4 V, `--gate-max` up to 5 V). Results are saved as a CSV and PNG in `data/`.
+`iv_sweep.py` steps the load from 0 to 300 mA in 10 mA steps (`--max-current`, `--step`), adjusting the gate in a closed loop at each point. It stops and turns the gate off on over-current, a negative current reading (wrong CH2 polarity: use `--current-sign -1`), rail collapse (|V| < 3 V), load oscillation, or if the current can't be reached within the gate limit (default 4 V, `--gate-max` up to 5 V). Results are saved as a CSV and PNG in `data/`; move the runs you keep into the folder for that board revision (`plot_datasheet.py` reads `data/rev2.2/`).
 
 | Script | Purpose |
 |---|---|
@@ -60,5 +60,5 @@ python3 ripple.py --source "USB-C charger" --gate-max 5.0 --probe-shorted --load
 
 ## Data
 
-- [data/rev2.2](data/rev2.2): Rev 2.2, USB-C input (2026-12-02)
+- [data/rev2.2](data/rev2.2): Rev 2.2, USB-C input (2026-12-02 to 2026-12-03): I-V sweeps, ripple runs and scope screenshots
 - [data/rev2](data/rev2): Rev 2 measurements (`NVC2-testing.ods`), R plot script and plot
